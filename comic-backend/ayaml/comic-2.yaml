@@ -1,0 +1,168 @@
+characters:
+  - id: char_1
+    width: 832
+    height: 1248
+    description: Jax is a rugged space cowboy in his late 30s to early 40s, with a weathered face etched by hardship and a
+      steely gaze that speaks of unwavering resolve. He's clad in a worn, dark leather duster that trails behind him
+      like a shadow, its texture hinting at countless journeys through unforgiving environments. His build is lean but
+      muscular, honed by a life of action and survival, and a perpetual glint of defiance shines in his narrowed eyes.
+      His style is utilitarian and practical, reflecting his no-nonsense approach to life and his readiness for any
+      confrontation.
+    contextImages: []
+    prompt: Jax is a rugged space cowboy in his late 30s to early 40s, with a weathered face etched by hardship and a steely
+      gaze that speaks of unwavering resolve. He's clad in a worn, dark leather duster that trails behind him like a
+      shadow, its texture hinting at countless journeys through unforgiving environments. His build is lean but
+      muscular, honed by a life of action and survival, and a perpetual glint of defiance shines in his narrowed eyes.
+      His style is utilitarian and practical, reflecting his no-nonsense approach to life and his readiness for any
+      confrontation., full body pose, center, white background, comic book style
+  - id: char_2
+    width: 832
+    height: 1248
+    description: Flicker is a small, wiry informant with a perpetually anxious demeanor, his features sharp and his eyes
+      constantly darting. He's often seen sweating profusely, his clothing nondescript and ill-fitting, suggesting he's
+      more accustomed to the shadows than the spotlight. His nervous gestures and clutching of a datapad betray his
+      volatile nature and his involvement in clandestine dealings. Flicker embodies a sense of vulnerability and unease,
+      his appearance a testament to a life lived on the edge of discovery and danger.
+    contextImages: []
+    prompt: Flicker is a small, wiry informant with a perpetually anxious demeanor, his features sharp and his eyes
+      constantly darting. He's often seen sweating profusely, his clothing nondescript and ill-fitting, suggesting he's
+      more accustomed to the shadows than the spotlight. His nervous gestures and clutching of a datapad betray his
+      volatile nature and his involvement in clandestine dealings. Flicker embodies a sense of vulnerability and unease,
+      his appearance a testament to a life lived on the edge of discovery and danger., full body pose, center, white
+      background, comic book style
+panels:
+  - id: panel1
+    width: 832
+    height: 1248
+    description: An **establishing-shot** reveals a grimy, rust-colored spaceport on a desolate, alien planet. In the
+      foreground, a rugged space cowboy, CHAR_1, with weathered leather duster and a glint of defiance in his eyes,
+      stands beside his beat-up starship. Middle ground shows a shadowy figure, CHAR_2, the pirate informant, nervously
+      gesturing towards a nondescript cargo shuttle. The background is dominated by the twin, dull orange suns of the
+      planet setting, casting long, distorted shadows and bathing the scene in a muted, dusty light.
+    contextImages:
+      - char_1
+      - char_2
+    prompt: An **establishing-shot** reveals a grimy, rust-colored spaceport on a desolate, alien planet. In the foreground,
+      a rugged space cowboy, CHAR_1, with weathered leather duster and a glint of defiance in his eyes, stands beside
+      his beat-up starship. Middle ground shows a shadowy figure, CHAR_2, the pirate informant, nervously gesturing
+      towards a nondescript cargo shuttle. The background is dominated by the twin, dull orange suns of the planet
+      setting, casting long, distorted shadows and bathing the scene in a muted, dusty light., establishing-shot camera
+      angle, comic book style, high quality, detailed
+  - id: panel2
+    width: 832
+    height: 1248
+    description: A **medium-shot** focuses on CHAR_1's face as he receives the intel from CHAR_2. The harsh, flickering neon
+      signs of a nearby cantina cast sickly green and purple hues across their features. CHAR_1's brow is furrowed with
+      a mix of suspicion and grim determination, his eyes narrowed. CHAR_2, sweating profusely, clutches a datapad, his
+      gaze darting nervously from CHAR_1 to the darkened alleys. The atmosphere is tense, thick with unspoken threats
+      and the scent of stale synth-ale.
+    contextImages:
+      - panel_1
+      - char_1
+      - char_2
+    prompt: A **medium-shot** focuses on CHAR_1's face as he receives the intel from CHAR_2. The harsh, flickering neon
+      signs of a nearby cantina cast sickly green and purple hues across their features. CHAR_1's brow is furrowed with
+      a mix of suspicion and grim determination, his eyes narrowed. CHAR_2, sweating profusely, clutches a datapad, his
+      gaze darting nervously from CHAR_1 to the darkened alleys. The atmosphere is tense, thick with unspoken threats
+      and the scent of stale synth-ale., medium-shot camera angle, comic book style, high quality, detailed
+  - id: panel3
+    width: 944
+    height: 1104
+    description: A **close-up** on the creature, the true cargo. Its skin shimmers with an iridescent, bioluminescent glow,
+      a soft, ethereal blue. Large, soulful, obsidian eyes blink slowly, filled with an innocent fear and a nascent
+      awareness. Delicate, tendril-like appendages twitch, expressing a subtle vulnerability. The texture of its skin is
+      like polished obsidian, reflecting the faint light of the smuggling bay, creating a mood of fragile beauty amidst
+      the encroaching darkness.
+    contextImages:
+      - panel_2
+    prompt: A **close-up** on the creature, the true cargo. Its skin shimmers with an iridescent, bioluminescent glow, a
+      soft, ethereal blue. Large, soulful, obsidian eyes blink slowly, filled with an innocent fear and a nascent
+      awareness. Delicate, tendril-like appendages twitch, expressing a subtle vulnerability. The texture of its skin is
+      like polished obsidian, reflecting the faint light of the smuggling bay, creating a mood of fragile beauty amidst
+      the encroaching darkness., close-up camera angle, comic book style, high quality, detailed
+  - id: panel4
+    width: 944
+    height: 1104
+    description: A **two-shot** shows CHAR_1 confronting the pirate captain, a hulking brute with cybernetic implants and a
+      sneer etched onto his face, in the cramped cargo bay. The creature is visible in a reinforced containment unit
+      between them, its luminescence a stark contrast to the grimy metal of the ship. CHAR_1 stands with his hand
+      hovering near his blaster, his posture tense and ready. The pirate captain laughs menacingly, his gaze predatory
+      as he eyes CHAR_1. The lighting is stark and utilitarian, highlighting the metallic surfaces and the palpable
+      tension.
+    contextImages:
+      - panel_3
+      - char_1
+      - char_2
+    prompt: A **two-shot** shows CHAR_1 confronting the pirate captain, a hulking brute with cybernetic implants and a sneer
+      etched onto his face, in the cramped cargo bay. The creature is visible in a reinforced containment unit between
+      them, its luminescence a stark contrast to the grimy metal of the ship. CHAR_1 stands with his hand hovering near
+      his blaster, his posture tense and ready. The pirate captain laughs menacingly, his gaze predatory as he eyes
+      CHAR_1. The lighting is stark and utilitarian, highlighting the metallic surfaces and the palpable tension.,
+      two-shot camera angle, comic book style, high quality, detailed
+  - id: panel5
+    width: 832
+    height: 1248
+    description: An **over-shoulder** shot from behind CHAR_1, looking past him at the creature. He has just sprung the
+      containment unit open, and the alien is now cautiously emerging, its iridescent glow illuminating CHAR_1's
+      determined profile. The pirate captain and his crew are visible in the background, a chaotic blur of motion and
+      raised weapons. The mood is one of urgent action, with a dramatic shaft of light cutting through the dust and
+      grime of the cargo hold.
+    contextImages:
+      - panel_4
+      - char_1
+      - char_2
+    prompt: An **over-shoulder** shot from behind CHAR_1, looking past him at the creature. He has just sprung the
+      containment unit open, and the alien is now cautiously emerging, its iridescent glow illuminating CHAR_1's
+      determined profile. The pirate captain and his crew are visible in the background, a chaotic blur of motion and
+      raised weapons. The mood is one of urgent action, with a dramatic shaft of light cutting through the dust and
+      grime of the cargo hold., over-shoulder camera angle, comic book style, high quality, detailed
+  - id: panel6
+    width: 1456
+    height: 720
+    description: A **low-angle** shot emphasizes the awe-inspiring presence of the alien creature as it hovers in mid-air,
+      its tendrils gently unfurling. CHAR_1 stands protectively in front of it, blaster drawn and aimed at the
+      retreating pirates. The ceiling of the ship is a dark expanse, making the creature appear almost divine. The
+      lighting is dramatic, with the creature's bioluminescence providing a soft, angelic glow against the dark,
+      metallic textures of the ship, creating a sense of wonder and nascent hope.
+    contextImages:
+      - panel_5
+      - char_1
+    prompt: A **low-angle** shot emphasizes the awe-inspiring presence of the alien creature as it hovers in mid-air, its
+      tendrils gently unfurling. CHAR_1 stands protectively in front of it, blaster drawn and aimed at the retreating
+      pirates. The ceiling of the ship is a dark expanse, making the creature appear almost divine. The lighting is
+      dramatic, with the creature's bioluminescence providing a soft, angelic glow against the dark, metallic textures
+      of the ship, creating a sense of wonder and nascent hope., low-angle camera angle, comic book style, high quality,
+      detailed
+  - id: panel7
+    width: 1456
+    height: 720
+    description: A **high-angle** shot looks down on the alien creature as it nestles into CHAR_1's protective embrace, its
+      bioluminescence pulsing softly. CHAR_1's face is etched with a newfound compassion, a stark contrast to his
+      hardened exterior. The wrecked cargo bay is spread out below them, littered with debris and the scattered forms of
+      defeated pirates. The mood is one of quiet resolution and the dawning of an unexpected connection, bathed in the
+      soft, fading light of the setting suns filtering through a cracked viewport.
+    contextImages:
+      - panel_6
+      - char_1
+    prompt: A **high-angle** shot looks down on the alien creature as it nestles into CHAR_1's protective embrace, its
+      bioluminescence pulsing softly. CHAR_1's face is etched with a newfound compassion, a stark contrast to his
+      hardened exterior. The wrecked cargo bay is spread out below them, littered with debris and the scattered forms of
+      defeated pirates. The mood is one of quiet resolution and the dawning of an unexpected connection, bathed in the
+      soft, fading light of the setting suns filtering through a cracked viewport., high-angle camera angle, comic book
+      style, high quality, detailed
+  - id: panel8
+    width: 1456
+    height: 720
+    description: A **wide-shot** shows CHAR_1's starship blasting off from the desolate planet, leaving the grimy spaceport
+      behind. The alien creature's gentle glow is visible through the ship's main viewport. The vast, star-strewn
+      expanse of space stretches out before them, a canvas of deep blues and purples punctuated by distant nebulae. The
+      overall mood is one of escape and a new beginning, the muted colors of the planet giving way to the vibrant,
+      infinite possibilities of the cosmos.
+    contextImages:
+      - panel_7
+      - char_1
+    prompt: A **wide-shot** shows CHAR_1's starship blasting off from the desolate planet, leaving the grimy spaceport
+      behind. The alien creature's gentle glow is visible through the ship's main viewport. The vast, star-strewn
+      expanse of space stretches out before them, a canvas of deep blues and purples punctuated by distant nebulae. The
+      overall mood is one of escape and a new beginning, the muted colors of the planet giving way to the vibrant,
+      infinite possibilities of the cosmos., wide-shot camera angle, comic book style, high quality, detailed

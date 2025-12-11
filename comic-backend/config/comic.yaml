@@ -1,0 +1,168 @@
+characters:
+  - id: char_1
+    width: 832
+    height: 1248
+    description: AURA is a sleek, humanoid robot constructed from polished chrome, its form designed with elegant,
+      articulated joints that hint at advanced engineering. Its optical sensors are typically a sharp, intense blue, but
+      can shift to a softer, pulsing cyan hue, sometimes accompanied by faint, spiderweb-like micro-cracks around them,
+      indicating internal processing or strain.  When exhibiting emotions, AURA's posture can become slumped or its arms
+      may tentatively splay, suggesting a nascent and developing internal world.
+    contextImages: []
+    prompt: AURA is a sleek, humanoid robot constructed from polished chrome, its form designed with elegant, articulated
+      joints that hint at advanced engineering. Its optical sensors are typically a sharp, intense blue, but can shift
+      to a softer, pulsing cyan hue, sometimes accompanied by faint, spiderweb-like micro-cracks around them, indicating
+      internal processing or strain.  When exhibiting emotions, AURA's posture can become slumped or its arms may
+      tentatively splay, suggesting a nascent and developing internal world., full body pose, center, white background,
+      comic book style
+  - id: char_2
+    width: 832
+    height: 1248
+    description: Dr. Aris Thorne is a weary scientist, characterized by a stained, functional lab coat that speaks of long
+      hours and intense dedication to his work. His appearance suggests middle age, with a build that is neither
+      particularly imposing nor frail, but his body language, whether gesturing emphatically or offering comforting
+      gestures, conveys deep concern and a blend of scientific apprehension and nascent emotional connection.
+    contextImages: []
+    prompt: Dr. Aris Thorne is a weary scientist, characterized by a stained, functional lab coat that speaks of long hours
+      and intense dedication to his work. His appearance suggests middle age, with a build that is neither particularly
+      imposing nor frail, but his body language, whether gesturing emphatically or offering comforting gestures, conveys
+      deep concern and a blend of scientific apprehension and nascent emotional connection., full body pose, center,
+      white background, comic book style
+panels:
+  - id: panel1
+    width: 832
+    height: 1248
+    description: An establishing shot reveals the ancient, moss-covered Dragon Peaks, shrouded in swirling mists. In the
+      foreground, Elara, a young woman with determined eyes and worn leather armor, stands beside Ignis, her
+      magnificent, ruby-scaled dragon, who lets out a plume of smoke. The sky above is a bruised twilight, hinting at an
+      impending storm, with jagged peaks piercing the horizon. The overall mood is one of foreboding and reluctant duty,
+      amplified by the cool, damp air and the muted, earthy color palette.
+    contextImages:
+      - char_1
+      - char_2
+    prompt: An establishing shot reveals the ancient, moss-covered Dragon Peaks, shrouded in swirling mists. In the
+      foreground, Elara, a young woman with determined eyes and worn leather armor, stands beside Ignis, her
+      magnificent, ruby-scaled dragon, who lets out a plume of smoke. The sky above is a bruised twilight, hinting at an
+      impending storm, with jagged peaks piercing the horizon. The overall mood is one of foreboding and reluctant duty,
+      amplified by the cool, damp air and the muted, earthy color palette., establishing-shot camera angle, comic book
+      style, high quality, detailed
+  - id: panel2
+    width: 832
+    height: 1248
+    description: A medium shot focuses on Elara as she consults a tattered map spread across a rough-hewn wooden table
+      inside a dimly lit cave. The flickering torchlight casts long, dancing shadows on the cave walls, illuminating
+      ancient carvings and the determined set of her jaw. Her brow is furrowed in concentration, her fingers tracing a
+      treacherous path, while Ignis's massive head rests beside her, his golden eyes watchful. The atmosphere is one of
+      quiet tension and strategic planning, with the scent of damp earth and brimstone hanging heavy.
+    contextImages:
+      - panel_1
+      - char_1
+    prompt: A medium shot focuses on Elara as she consults a tattered map spread across a rough-hewn wooden table inside a
+      dimly lit cave. The flickering torchlight casts long, dancing shadows on the cave walls, illuminating ancient
+      carvings and the determined set of her jaw. Her brow is furrowed in concentration, her fingers tracing a
+      treacherous path, while Ignis's massive head rests beside her, his golden eyes watchful. The atmosphere is one of
+      quiet tension and strategic planning, with the scent of damp earth and brimstone hanging heavy., medium-shot
+      camera angle, comic book style, high quality, detailed
+  - id: panel3
+    width: 944
+    height: 1104
+    description: A close-up captures the intensity in Ignis's fiery orange eyes as a single tear of molten gold streaks down
+      his scaled cheek. The intricate detail of his scales, catching the torchlight, is palpable, conveying a deep,
+      unspoken sorrow and concern for Elara. His snout is slightly lowered, a silent reassurance, and the ambient light
+      from his internal fire casts a warm, yet melancholic glow on his face. This panel emphasizes the emotional bond
+      between rider and dragon, a silent understanding of the peril ahead.
+    contextImages:
+      - panel_2
+      - char_2
+    prompt: A close-up captures the intensity in Ignis's fiery orange eyes as a single tear of molten gold streaks down his
+      scaled cheek. The intricate detail of his scales, catching the torchlight, is palpable, conveying a deep, unspoken
+      sorrow and concern for Elara. His snout is slightly lowered, a silent reassurance, and the ambient light from his
+      internal fire casts a warm, yet melancholic glow on his face. This panel emphasizes the emotional bond between
+      rider and dragon, a silent understanding of the peril ahead., close-up camera angle, comic book style, high
+      quality, detailed
+  - id: panel4
+    width: 944
+    height: 1104
+    description: A two-shot depicts Elara mounting Ignis, her small figure dwarfed by his immense power, as they prepare to
+      depart the cave. Her grip on his neck scales is firm, her expression a mixture of apprehension and newfound
+      resolve, while Ignis lowers himself slightly, his powerful wings beginning to unfurl. The cave entrance behind
+      them is a dark maw, contrasting with the faint, ethereal glow of the nascent magical storm brewing beyond. The
+      mood is one of critical departure, the weight of the quest settling upon them.
+    contextImages:
+      - panel_3
+      - char_1
+      - char_2
+    prompt: A two-shot depicts Elara mounting Ignis, her small figure dwarfed by his immense power, as they prepare to
+      depart the cave. Her grip on his neck scales is firm, her expression a mixture of apprehension and newfound
+      resolve, while Ignis lowers himself slightly, his powerful wings beginning to unfurl. The cave entrance behind
+      them is a dark maw, contrasting with the faint, ethereal glow of the nascent magical storm brewing beyond. The
+      mood is one of critical departure, the weight of the quest settling upon them., two-shot camera angle, comic book
+      style, high quality, detailed
+  - id: panel5
+    width: 832
+    height: 1248
+    description: An over-the-shoulder shot from Elara's perspective shows the vast, treacherous landscape unfolding before
+      them as they fly. Jagged, ice-covered cliffs stretch into the distance, buffeted by gale-force winds that whip
+      Elara's hair and cloak. Below, the turbulent clouds churn like a stormy sea, hinting at the elemental planes
+      bleeding into the human world. The cold, biting wind and the muted blues and grays of the environment create a
+      sense of isolation and overwhelming challenge.
+    contextImages:
+      - panel_4
+      - char_1
+    prompt: An over-the-shoulder shot from Elara's perspective shows the vast, treacherous landscape unfolding before them
+      as they fly. Jagged, ice-covered cliffs stretch into the distance, buffeted by gale-force winds that whip Elara's
+      hair and cloak. Below, the turbulent clouds churn like a stormy sea, hinting at the elemental planes bleeding into
+      the human world. The cold, biting wind and the muted blues and grays of the environment create a sense of
+      isolation and overwhelming challenge., over-shoulder camera angle, comic book style, high quality, detailed
+  - id: panel6
+    width: 1456
+    height: 720
+    description: A low-angle shot looks up at Ignis soaring powerfully through a vortex of swirling, unnatural energy, his
+      scales reflecting the chaotic, multi-colored light. Bolts of raw elemental power, crackling with purple and green
+      energy, lash out from the vortex, narrowly missing his massive form. Elara, clinging tightly to his back, is a
+      small silhouette against the tumultuous sky, her posture conveying both fear and grim determination. The dynamic
+      movement and the raw, untamed energy of the elemental planes create a palpable sense of danger.
+    contextImages:
+      - panel_5
+      - char_1
+      - char_2
+    prompt: A low-angle shot looks up at Ignis soaring powerfully through a vortex of swirling, unnatural energy, his scales
+      reflecting the chaotic, multi-colored light. Bolts of raw elemental power, crackling with purple and green energy,
+      lash out from the vortex, narrowly missing his massive form. Elara, clinging tightly to his back, is a small
+      silhouette against the tumultuous sky, her posture conveying both fear and grim determination. The dynamic
+      movement and the raw, untamed energy of the elemental planes create a palpable sense of danger., low-angle camera
+      angle, comic book style, high quality, detailed
+  - id: panel7
+    width: 1456
+    height: 720
+    description: A high-angle shot surveys the scene from above, showing Ignis and Elara as tiny specks against the backdrop
+      of a colossal, crumbling portal that bleeds raw elemental energy into the sky. Ruined structures of an ancient
+      civilization lie scattered below, engulfed by the encroaching chaos. The sky is a violent tapestry of unnatural
+      hues, and the ground below is fractured and glowing with unstable magic, emphasizing the scale of the threat and
+      the isolation of their mission.
+    contextImages:
+      - panel_6
+      - char_1
+      - char_2
+    prompt: A high-angle shot surveys the scene from above, showing Ignis and Elara as tiny specks against the backdrop of a
+      colossal, crumbling portal that bleeds raw elemental energy into the sky. Ruined structures of an ancient
+      civilization lie scattered below, engulfed by the encroaching chaos. The sky is a violent tapestry of unnatural
+      hues, and the ground below is fractured and glowing with unstable magic, emphasizing the scale of the threat and
+      the isolation of their mission., high-angle camera angle, comic book style, high quality, detailed
+  - id: panel8
+    width: 1456
+    height: 720
+    description: A wide shot captures the climax as Elara, empowered by a surge of raw elemental energy channeling through
+      Ignis, reaches out towards the shimmering, stolen artifact held by a shadowy, cloaked figure. Ignis roars, a
+      torrent of flame erupting from his maw, illuminating the chaotic, swirling vortex of the unstable portal. The
+      stolen artifact pulses with an unnatural light, casting fractured beams across the desolate, war-torn landscape.
+      The tension is at its peak, the fate of both worlds hanging precariously in the balance.
+    contextImages:
+      - panel_7
+      - char_1
+      - char_2
+    prompt: A wide shot captures the climax as Elara, empowered by a surge of raw elemental energy channeling through Ignis,
+      reaches out towards the shimmering, stolen artifact held by a shadowy, cloaked figure. Ignis roars, a torrent of
+      flame erupting from his maw, illuminating the chaotic, swirling vortex of the unstable portal. The stolen artifact
+      pulses with an unnatural light, casting fractured beams across the desolate, war-torn landscape. The tension is at
+      its peak, the fate of both worlds hanging precariously in the balance., wide-shot camera angle, comic book style,
+      high quality, detailed
